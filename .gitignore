@@ -1,0 +1,7 @@
+
+# Artefactos locales
+data/empleados_limpio.csv
+data/rrhh_analitica.db
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
