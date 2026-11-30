@@ -1,0 +1,16 @@
+variable,tipo,descripcion,rango,notas
+id_empleado,int,Identificador único,Entero positivo,Clave primaria
+nombre,string,Nombre completo,Texto,Sin nulos
+edad,int,Edad en años,"[16, 75]",Valores imposibles corregidos
+ciudad,string,Ciudad de adscripción,6 ciudades + Desconocido,Capitalización normalizada
+departamento,string,Área funcional,6 áreas + Desconocido,Vacíos → Desconocido
+salario,float,Salario mensual bruto (MXN),IQR winsorizado,Imputado por mediana depto
+experiencia_anios,int,Años de experiencia,>= 0,Nulos → mediana global
+satisfaccion,float,Satisfacción laboral,"[1, 10]",Nulos → mediana global
+fecha_ingreso,datetime,Fecha de ingreso,YYYY-MM-DD,Formatos unificados
+genero,string,Género declarado,"M, F, Otro, Desconocido",Mayúsculas normalizadas
+horas_semanales,int,Horas por semana,~30-55,Sin nulos
+rango_edad,category,Bucket etario,4 categorías,Derivada de edad
+ratio_salario_experiencia,float,Salario por año de experiencia,> 0,Div/0 tratado
+alta_satisfaccion,int,Satisfacción >= 7,0 o 1,Derivada binaria
+antiguedad_anios,float,Años desde ingreso,>= 0,Derivada de fecha_ingreso

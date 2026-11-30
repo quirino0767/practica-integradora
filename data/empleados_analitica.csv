@@ -1,0 +1,511 @@
+id_empleado,nombre,edad,ciudad,departamento,salario,experiencia_anios,satisfaccion,fecha_ingreso,genero,horas_semanales
+390,Sofía Ramos,53,Tijuana,FINANZAS,28482.86,11.0,2.5,2016-06-01,M,50
+31,Ximena Ramírez,40,,TI,,,,2016-03-11,Otro,34
+110,Ximena Chávez,58,Guadalajara,Marketing,37932.05,16.0,2.7,2019-04-22,Otro,37
+108,Miguel Sánchez,12,guadalajara,TI,36811.01,11.0,8.8,2015-07-09,M,41
+432,Luis Hernández,40,Monterrey,Finanzas,23777.56,6.0,4.2,2024/11/23,Otro,42
+331,Arturo Torres,29,puebla,Finanzas,24001.44,8.0,2.5,2022-08-12,F,24
+9,Valeria Martínez,36,monterrey,RECURSOS HUMANOS,16285.91,6.0,8.5,2017-12-19,Otro,37
+244,Diego Ortiz,44,Querétaro,RECURSOS HUMANOS,25989.26,10.0,9.3,2017-11-18,M,44
+449,Emilio Chávez,34,Querétaro,,32876.58,6.0,6.2,2015-07-30,Otro,45
+159,Ricardo Cruz,31,ciudad de méxico,Ventas,38231.01,17.0,8.2,2017-06-26,F,38
+26,Gabriela González,29,Tijuana,Finanzas,26316.27,8.0,2.7,2015-09-18,Otro,47
+186,Jorge Torres,31,Querétaro,Marketing,28673.01,10.0,,2018-03-28,Otro,44
+67,Camila Ramos,44,N/A,Ventas,23496.67,6.0,9.6,2021-01-11,M,41
+98,Arturo Flores,30,Querétaro,Recursos Humanos,24810.88,10.0,5.4,2024-07-05,Otro,34
+65,Elena Flores,43,Guadalajara,Recursos Humanos,21329.28,6.0,7.8,2016-06-20,F,48
+154,Ana Morales,34,Monterrey,TI,25012.54,8.0,4.5,2017-05-18,F,45
+176,Isabel Ortiz,34,Puebla,Finanzas,23193.63,2.0,2.4,2018-05-02,F,48
+460,Miguel Rodríguez,44,Tijuana,Marketing,24714.5,6.0,3.0,2018-07-22,F,34
+13,María Hernández,26,Tijuana,TI,25000.1,2.0,9.0,2015-11-23,F,50
+177,Sergio Chávez,32,puebla,Recursos Humanos,29011.69,11.0,6.3,2021-12-18,Otro,32
+182,Miguel Torres,50,Tijuana,Finanzas,34965.5,9.0,6.1,2022-09-16,M,35
+235,Diego Chávez,49,Monterrey,Marketing,33154.92,13.0,4.5,2015-03-31,F,35
+1,Gabriela Martínez,42,Ciudad de México,Marketing,25990.75,7.0,,2017-09-30,F,51
+448,Ximena García,43,Querétaro,Finanzas,27467.09,8.0,3.0,2022-05-09,F,38
+415,Paola Chávez,49,Guadalajara,TI,36655.79,11.0,1.8,2022-01-01,Otro,48
+57,Andrés Gutiérrez,54,Tijuana,Marketing,13239.82,0.0,4.4,2016-09-26,F,42
+456,Alejandro Morales,38,Querétaro,FINANZAS,27974.89,9.0,6.3,2016-12-10,F,32
+28,Javier García,43,Tijuana,Marketing,21082.19,3.0,2.2,2022-08-24,M,41
+312,Sergio Martínez,39,Guadalajara,Finanzas,30215.26,4.0,6.4,2019-06-29,Otro,53
+436,Paola Gutiérrez,47,Guadalajara,Recursos Humanos,31231.98,16.0,6.9,2018-03-28,Otro,39
+454,Daniela Ramos,46,Puebla,Marketing,28550.6,4.0,4.9,2015-09-13,Otro,30
+222,Fernanda Morales,41,Querétaro,Ventas,26629.17,7.0,3.9,2015-10-08,Otro,34
+418,Paola Ramírez,52,Tijuana,TI,30033.16,8.0,1.7,2019-09-03,Otro,42
+302,Daniela Torres,37,Ciudad de México,TI,32500.76,7.0,2.9,2021-09-20,F,45
+126,Ximena Díaz,33,Querétaro,Marketing,24855.4,5.0,6.8,2021-02-14,Otro,47
+155,Diego Ramírez,28,monterrey,Recursos Humanos,12296.51,1.0,6.1,2022-11-12,Otro,48
+393,Diego Rivera,21,Puebla,Ventas,22459.41,3.0,4.3,2016-07-17,Otro,51
+470,Alejandro Pérez,42,Ciudad de México,Operaciones,13997.12,1.0,8.7,2019-07-25,M,35
+187,Camila Martínez,39,Puebla,Marketing,19160.58,8.0,6.7,2022-11-06,F,46
+349,Camila Cruz,16,monterrey,Finanzas,27957.98,4.0,4.0,2020-11-30,Otro,41
+132,Sergio Cruz,37,Guadalajara,Ventas,38354.76,11.0,4.6,2019-04-02,F,45
+259,Sergio Rivera,34,ciudad de méxico,Marketing,19873.28,6.0,3.0,2021-02-08,F,35
+163,Miguel Ramírez,37,Guadalajara,Ventas,16718.47,0.0,2.6,2017-02-27,Otro,43
+419,Roberto García,21,Puebla,Marketing,16723.43,4.0,8.2,2018-04-01,Otro,36
+402,Mariana González,35,Monterrey,OPERACIONES,38967.45,19.0,6.1,2016-05-12,M,47
+130,Roberto Gutiérrez,150,Ciudad de México,Finanzas,31917.44,10.0,2.4,2021-04-30,Otro,44
+90,María Ramírez,20,Monterrey,Marketing,36544.25,15.0,4.1,2019-06-26,Otro,41
+303,Luis García,50,Guadalajara,Recursos Humanos,25835.33,8.0,6.3,2023-08-10,M,52
+121,Sofía Sánchez,46,Puebla,Marketing,15942.46,0.0,2.1,2022-12-03,M,46
+479,Lucía Rodríguez,42,Ciudad de México,Recursos Humanos,35601.8,15.0,3.7,2023-03-14,M,32
+51,Elena Rodríguez,31,Querétaro,Finanzas,30639.92,12.0,1.2,2019-09-25,M,41
+306,Mariana Sánchez,46,Querétaro,Operaciones,23751.93,3.0,2.8,2024-01-16,Otro,39
+384,Miguel Flores,41,Ciudad de México,Ventas,28433.4,11.0,2.3,2022-05-31,F,37
+288,Ricardo Sánchez,37,Ciudad de México,Recursos Humanos,35042.27,12.0,9.1,2019-02-14,Otro,49
+314,Pedro Flores,49,Guadalajara,Ventas,23591.3,4.0,5.7,2022-02-06,Otro,46
+128,Andrés Morales,39,Ciudad de México,Finanzas,30246.63,12.0,9.5,2022-07-02,F,28
+406,Héctor Morales,36,Querétaro,Finanzas,19956.11,2.0,8.8,2024-03-26,F,44
+299,Camila Díaz,41,Puebla,Operaciones,32841.89,12.0,8.8,2019-08-24,F,38
+236,Renata Gómez,30,Monterrey,Ventas,29820.57,9.0,8.0,2024-09-13,Otro,40
+255,Camila Rivera,44,Tijuana,Marketing,26258.85,10.0,1.2,2021-01-21,Otro,41
+42,María Flores,40,Ciudad de México,Operaciones,22829.69,3.0,7.7,2017-07-31,Otro,42
+358,Emilio Pérez,20,Guadalajara,Ventas,15563.31,0.0,4.4,2024-04-21,F,48
+484,Arturo Sánchez,48,Ciudad de México,RECURSOS HUMANOS,31934.45,12.0,5.5,2017-08-22,F,42
+387,Sergio Rivera,31,Querétaro,Finanzas,34555.45,16.0,3.8,2022-03-04,F,47
+319,Alejandro Chávez,39,Tijuana,Marketing,16292.67,0.0,3.3,2018-08-16,Otro,41
+372,Gabriela Martínez,36,,Marketing,,,,2016-06-30,,28
+343,Isabel Ramos,28,Guadalajara,Operaciones,35250.1,10.0,1.8,2016-09-23,F,35
+240,Héctor Pérez,25,Tijuana,VENTAS,11459.35,0.0,5.0,2022-04-01,Otro,51
+467,Roberto Chávez,33,Guadalajara,TI,35673.58,11.0,4.9,2022-07-06,M,45
+295,Héctor Ortiz,42,Guadalajara,Finanzas,39515.93,18.0,9.8,2020-02-02,F,47
+304,Sofía Ramírez,19,Monterrey,RECURSOS HUMANOS,31845.5,8.0,8.9,2015-02-01,M,45
+301,Carlos Torres,44,tijuana,Marketing,31324.09,13.0,9.9,2020-06-16,Otro,34
+290,Javier Ramos,38,Querétaro,Marketing,33284.07,16.0,1.8,2021-03-30,Otro,42
+275,Sofía López,38,Guadalajara,Recursos Humanos,11939.55,1.0,4.3,2022-02-06,Otro,40
+198,Lucía Flores,40,Ciudad de México,FINANZAS,28360.86,6.0,8.6,2024-04-01,Otro,46
+214,Elena Sánchez,32,Querétaro,Finanzas,34034.18,9.0,7.5,2024-08-07,M,41
+309,Paola Gómez,45,Tijuana,Marketing,29107.86,6.0,9.0,2018-03-31,F,39
+220,Ricardo Ramírez,41,monterrey,Operaciones,15598.04,6.0,8.8,2019-06-17,Otro,41
+69,María Sánchez,49,,Recursos Humanos,,,,2019-11-30,,45
+195,Fernanda Flores,44,,Ventas,,,,2018-09-12,,35
+254,Carlos Martínez,40,guadalajara,Operaciones,28690.78,4.0,2.5,2019-05-11,M,34
+34,Roberto Flores,45,Puebla,VENTAS,15595.28,3.0,,2019-01-26,M,35
+468,Ximena Ortiz,43,guadalajara,Marketing,36979.56,21.0,4.2,2015-08-04,M,47
+160,Valeria Sánchez,27,Monterrey,Marketing,22348.53,12.0,1.8,2019-02-20,Otro,48
+458,Isabel Ramírez,37,Querétaro,Finanzas,14784.05,1.0,6.8,2017-10-06,M,46
+280,Fernanda Cruz,38,Puebla,Finanzas,16632.81,4.0,6.6,2016-01-25,Otro,47
+497,Alejandro Rodríguez,35,Tijuana,Operaciones,22160.79,3.0,4.8,2016-01-08,F,48
+385,Miguel Torres,0,Puebla,Operaciones,21685.85,6.0,,2019-10-12,Otro,30
+334,Lucía Ramos,31,Guadalajara,Recursos Humanos,,11.0,,2021-07-14,M,38
+363,Pedro Díaz,37,Tijuana,Operaciones,25399.77,6.0,3.7,2015-09-15,F,32
+56,Valeria García,37,Puebla,RECURSOS HUMANOS,13420.23,3.0,4.9,2018-03-14,F,41
+60,Paola Morales,19,Querétaro,Operaciones,29339.47,14.0,5.9,2015-08-21,M,54
+79,Carlos López,46,Tijuana,TI,39509.21,8.0,3.5,2015-05-28,Otro,37
+203,Ana Ramos,33,Guadalajara,MARKETING,8664.39,0.0,7.3,2018-06-26,M,46
+209,Héctor Pérez,38,ciudad de méxico,Recursos Humanos,22592.89,4.0,7.4,2018-10-24,F,44
+97,Alejandro Rodríguez,31,Monterrey,Finanzas,29220.69,9.0,8.3,2022-06-13,M,40
+5,Ana Gutiérrez,38,Guadalajara,Marketing,12822.47,0.0,6.5,2022-11-12,Otro,42
+38,Javier González,28,Monterrey,Operaciones,29567.92,12.0,2.6,2019-09-30,Otro,41
+73,Carlos Gutiérrez,23,Guadalajara,Recursos Humanos,12126.22,0.0,8.0,2021-10-13,F,40
+112,Ana Martínez,22,puebla,TI,30693.43,11.0,5.3,2024-01-07,M,43
+347,Camila Sánchez,39,querétaro,TI,29103.94,6.0,8.4,2024-01-26,F,40
+386,Jorge Cruz,18,Monterrey,Finanzas,35851.84,11.0,8.6,2023-02-25,M,49
+440,Isabel Pérez,22,Guadalajara,Operaciones,16527.86,2.0,4.6,2019-07-03,Otro,26
+417,Sergio García,30,Ciudad de México,Ventas,14625.54,6.0,1.7,2023-08-25,Otro,43
+472,Miguel Flores,48,Monterrey,Marketing,24391.28,11.0,8.9,2023-08-15,M,44
+488,Jorge Gómez,35,Tijuana,Operaciones,26774.55,9.0,4.6,2023-08-20,Otro,50
+93,Roberto Díaz,17,Monterrey,Marketing,18182.12,7.0,1.7,2019-11-23,F,46
+300,Lucía Rodríguez,46,Querétaro,Ventas,23454.93,3.0,7.6,2019-10-27,F,41
+45,Daniela Sánchez,43,Monterrey,MARKETING,34416.01,13.0,9.0,2017-05-27,F,45
+6,Javier Díaz,31,Guadalajara,FINANZAS,34974.14,12.0,5.0,2018-02-13,Otro,38
+491,Héctor Ramos,34,,Finanzas,,,,2021-02-27,Otro,44
+120,Lucía Flores,48,Monterrey,Operaciones,12278.99,3.0,9.1,2016-07-20,M,42
+104,Emilio Chávez,61,Querétaro,Marketing,28837.98,13.0,2.1,2020-03-19,F,51
+248,Valeria García,28,Monterrey,Operaciones,34386.51,10.0,2.0,2020-02-06,M,43
+283,Andrés Martínez,32,Tijuana,Marketing,12815.02,0.0,5.8,2024-02-08,F,44
+380,Emilio Rivera,39,Puebla,Finanzas,19936.85,4.0,4.5,2019-12-07,Otro,44
+378,Lucía Hernández,34,,TI,,,,2019-01-02,,30
+269,Héctor Díaz,19,Querétaro,Ventas,22586.53,10.0,6.4,2015-09-18,Otro,29
+371,Diego López,39,Monterrey,TI,33924.41,10.0,6.7,2022-05-15,Otro,52
+346,Pedro Cruz,38,querétaro,Recursos Humanos,29371.69,6.0,9.0,2023-10-16,Otro,43
+127,Emilio Ramos,42,Guadalajara,Finanzas,37614.84,17.0,2.6,2018-01-22,M,34
+72,Arturo Martínez,33,Guadalajara,RECURSOS HUMANOS,28036.44,9.0,1.7,2024-12-23,M,47
+81,Sofía Hernández,41,monterrey,Recursos Humanos,39201.7,17.0,7.2,2019-01-05,M,38
+96,Arturo Gutiérrez,23,Tijuana,Marketing,23629.9,7.0,7.2,2023-04-07,Otro,28
+147,Gabriela Flores,22,Ciudad de México,Finanzas,27308.28,11.0,6.0,2016-03-08,F,52
+360,Ana López,33,Ciudad de México,Recursos Humanos,28983.9,11.0,8.2,2024-05-13,M,43
+152,Arturo López,33,monterrey,Finanzas,37532.13,10.0,7.0,2023-06-01,M,51
+23,Héctor Gutiérrez,38,Querétaro,Recursos Humanos,38230.56,20.0,,2021-07-22,Otro,43
+54,Renata García,41,Ciudad de México,TI,37442.67,16.0,3.2,2019-07-23,M,53
+178,Luis Ramos,29,Tijuana,Ventas,23149.86,8.0,2.2,2022-01-06,M,45
+279,Sergio Rodríguez,39,Puebla,Finanzas,23076.39,6.0,7.2,2019-08-22,M,40
+234,Sergio Morales,47,Ciudad de México,TI,30454.32,9.0,9.4,2021-05-31,F,42
+12,Gabriela Ramos,35,Monterrey,Operaciones,13767.39,4.0,,2022-11-25,M,48
+461,Ricardo Rivera,46,Querétaro,Marketing,19119.83,5.0,4.9,2018-03-24,F,43
+264,Paola Rodríguez,28,Guadalajara,Recursos Humanos,24540.16,11.0,5.1,2023-11-05,M,42
+246,Carlos Cruz,47,Ciudad de México,TI,17101.59,4.0,6.5,2024-08-24,M,44
+492,Arturo Morales,50,,Marketing,,,,2023-07-18,M,36
+252,Gabriela Cruz,49,Tijuana,RECURSOS HUMANOS,21098.71,6.0,3.1,2019-07-31,Otro,46
+313,Daniela López,48,Puebla,Recursos Humanos,30113.44,10.0,5.5,2018-10-22,Otro,38
+208,Javier Pérez,33,Puebla,TI,27352.04,5.0,7.4,2020-09-12,Otro,37
+88,Arturo Cruz,39,monterrey,Recursos Humanos,34706.32,13.0,4.6,2017-07-02,M,42
+370,Gabriela Gómez,28,Monterrey,Recursos Humanos,23573.65,8.0,6.9,2015-03-08,Otro,27
+420,Gabriela Torres,36,Puebla,TI,34136.44,11.0,5.3,2019-07-22,Otro,45
+167,Elena Torres,36,Guadalajara,Recursos Humanos,26787.91,5.0,3.9,2018-05-23,M,43
+166,Paola Ortiz,23,Querétaro,Recursos Humanos,22830.06,10.0,7.5,2024-05-03,M,49
+225,Ximena García,53,Ciudad de México,RECURSOS HUMANOS,28005.39,12.0,1.3,2018/04/16,M,39
+181,Camila Ramos,32,Puebla,Recursos Humanos,25734.31,9.0,5.3,2017-08-06,M,49
+357,Ana Flores,42,,Marketing,,,,2018-10-05,Otro,53
+457,Camila Gutiérrez,39,monterrey,OPERACIONES,21503.55,4.0,7.8,2022-07-31,F,42
+212,Sofía Cruz,27,querétaro,Finanzas,,,,2018-09-23,F,48
+474,Sergio Hernández,44,Guadalajara,Finanzas,14323.95,0.0,3.7,2015-05-29,M,35
+68,Elena Ortiz,57,Monterrey,TI,489504.61,13.0,4.0,2024-11-17,F,39
+150,Roberto Gutiérrez,31,Puebla,Finanzas,18996.21,5.0,3.5,2024-04-05,F,42
+309,Paola Gómez,45,Tijuana,Marketing,29107.86,6.0,9.0,2018-03-31,F,39
+18,Camila Gómez,43,Monterrey,Marketing,31628.47,13.0,2.7,2021-03-31,Otro,43
+85,Héctor Flores,38,,Marketing,,,,2024-02-03,,45
+401,Javier Gutiérrez,18,Monterrey,Recursos Humanos,23909.03,11.0,5.0,2022-12-25,M,43
+142,Arturo Torres,34,Querétaro,Marketing,25341.26,7.0,6.9,2019-06-13,F,37
+261,Carlos Cruz,40,Ciudad de México,Marketing,16323.52,0.0,5.8,2022-03-13,M,47
+429,Elena González,40,puebla,Operaciones,28003.59,8.0,4.4,2020-08-04,F,41
+408,Camila Cruz,40,tijuana,Operaciones,25863.79,0.0,8.8,2016-06-09,F,40
+431,Daniela Cruz,47,Guadalajara,TI,40104.63,14.0,3.7,2018-12-16,Otro,43
+296,Fernanda González,52,Monterrey,Recursos Humanos,37183.21,16.0,6.9,2018-08-21,Otro,45
+443,Ximena Ortiz,42,Guadalajara,Recursos Humanos,27291.44,8.0,2.1,2018-07-28,Otro,45
+80,Renata Rivera,36,Querétaro,Operaciones,20330.4,1.0,1.7,2019-10-27,M,31
+25,Daniela Morales,45,ciudad de méxico,Ventas,24211.18,3.0,6.7,2016-09-18,M,33
+66,Alejandro Torres,33,Puebla,Recursos Humanos,25848.59,9.0,8.4,2015-02-08,M,47
+115,Daniela Gutiérrez,13,querétaro,Recursos Humanos,22108.29,4.0,8.5,2021-11-14,F,40
+422,Camila Díaz,29,puebla,Finanzas,29701.86,9.0,5.0,2018-10-25,M,48
+291,Ana Ramos,34,Tijuana,Marketing,19211.49,8.0,4.1,2015-04-29,F,36
+273,Luis Morales,43,Puebla,FINANZAS,21502.72,3.0,6.8,2016-03-18,Otro,41
+267,Ana Pérez,61,Ciudad de México,Recursos Humanos,26568.2,9.0,2.1,2021-08-08,M,40
+375,Emilio Pérez,34,,Marketing,,,,2015-06-01,,50
+476,Arturo Torres,27,Ciudad de México,VENTAS,,2.0,,2021-05-15,F,45
+333,Fernanda Martínez,38,Querétaro,Marketing,19068.41,4.0,1.5,2018-03-09,F,50
+461,Ricardo Rivera,46,Querétaro,Marketing,19119.83,5.0,4.9,2018-03-24,F,43
+232,Camila Rivera,40,Querétaro,RECURSOS HUMANOS,24092.35,4.0,2.6,2019-10-04,Otro,41
+409,Ximena Gutiérrez,37,,Operaciones,,,,2023-08-11,M,45
+226,Diego Rivera,999,Puebla,TI,44608.04,14.0,8.3,2020-12-15,M,41
+294,María Pérez,25,Tijuana,Marketing,22124.72,5.0,8.0,2016-01-11,M,36
+223,Pedro Torres,33,Guadalajara,Marketing,25612.32,9.0,3.1,2019-11-13,M,44
+388,Emilio Hernández,35,Ciudad de México,Marketing,35112.27,15.0,8.7,2019-07-22,Otro,44
+196,Andrés Morales,46,Monterrey,Marketing,19356.51,6.0,1.3,2024/02/15,F,37
+397,Lucía Cruz,44,guadalajara,Operaciones,26892.5,6.0,9.9,2022-10-13,F,44
+105,Camila Cruz,29,,TI,,,,2020-04-22,,53
+421,Miguel Cruz,44,Ciudad de México,Marketing,16439.73,1.0,4.2,2016-10-09,M,43
+180,Jorge Gutiérrez,20,Ciudad de México,TI,23786.4,1.0,5.5,2019-08-01,M,36
+251,Javier Flores,38,Querétaro,TI,27942.03,8.0,6.5,2015-09-16,Otro,38
+136,Diego Sánchez,46,Tijuana,Ventas,27721.84,7.0,6.7,2015-06-14,Otro,30
+274,Ricardo Cruz,35,Ciudad de México,Ventas,34459.51,8.0,7.9,2021-10-27,F,40
+157,María Sánchez,32,tijuana,Finanzas,38530.34,8.0,4.0,2021-03-24,F,41
+336,Alejandro Gómez,34,Guadalajara,Operaciones,28269.89,10.0,7.9,2015-12-14,Otro,41
+260,Ximena Rivera,32,Ciudad de México,FINANZAS,23873.84,7.0,8.2,2017/02/16,F,42
+481,Fernanda Torres,44,querétaro,Marketing,25538.02,7.0,7.4,2016-12-19,M,47
+74,Elena Flores,17,,Marketing,,,,2024-07-25,,41
+41,Ximena Ortiz,40,Puebla,Ventas,16892.72,1.0,6.1,2017-07-09,M,44
+183,Pedro Ramírez,43,Tijuana,Operaciones,24562.62,6.0,8.7,2024-01-06,Otro,48
+239,Gabriela Rodríguez,36,Querétaro,RECURSOS HUMANOS,23907.71,8.0,3.9,2023-06-22,Otro,42
+211,Miguel Chávez,58,Querétaro,Marketing,26743.86,4.0,1.7,2024-09-14,F,43
+389,Diego Ortiz,36,,Marketing,,,,2015-05-08,M,31
+493,Pedro Ramos,32,Ciudad de México,OPERACIONES,10533.9,0.0,1.5,2020-12-03,F,49
+496,Sofía González,32,,OPERACIONES,,,,2016-04-21,F,42
+489,Miguel Martínez,33,Tijuana,Recursos Humanos,21373.92,3.0,7.1,2021-11-22,F,39
+228,María Ramos,38,Puebla,Operaciones,19276.34,4.0,9.4,2017-09-13,Otro,35
+433,Renata Morales,38,Monterrey,Operaciones,22424.58,11.0,2.9,2024/07/02,M,28
+70,Renata Gutiérrez,31,Tijuana,Recursos Humanos,15039.93,7.0,9.0,2024-01-19,Otro,52
+84,Sergio González,40,Guadalajara,Finanzas,19860.94,9.0,3.5,2017-01-04,M,36
+410,Sofía Díaz,49,Querétaro,Ventas,,6.0,,2020-10-23,M,48
+33,Sofía Rivera,40,Guadalajara,OPERACIONES,27263.1,4.0,6.9,2015-01-03,Otro,44
+4,Ana López,33,Guadalajara,TI,21936.62,4.0,8.1,2021-10-01,Otro,29
+169,Javier Torres,38,tijuana,TI,36180.85,13.0,5.3,2024-09-27,Otro,50
+14,Sergio Sánchez,27,Ciudad de México,Finanzas,30801.85,7.0,6.1,2020/02/01,F,46
+197,Isabel Gutiérrez,25,Ciudad de México,Finanzas,37621.4,15.0,9.7,2018-07-12,M,48
+241,Luis Torres,31,Puebla,Ventas,22768.06,1.0,6.6,2019-02-03,Otro,48
+71,Gabriela Ortiz,29,Ciudad de México,Marketing,,6.0,,2018-05-11,Otro,38
+293,Ana González,49,guadalajara,OPERACIONES,32184.19,11.0,6.6,2019-06-30,Otro,37
+373,Luis Rivera,33,Querétaro,Recursos Humanos,14174.73,4.0,6.5,2016-12-18,Otro,41
+499,Daniela Díaz,28,puebla,OPERACIONES,18229.07,2.0,6.4,2021-04-07,M,42
+495,Renata Gutiérrez,34,Querétaro,TI,18596.14,1.0,3.5,2021-01-07,Otro,43
+351,Lucía Hernández,54,Tijuana,Finanzas,30398.63,6.0,4.2,2021-03-21,F,51
+464,Mariana López,40,Monterrey,Finanzas,28692.08,8.0,4.2,2017-11-16,Otro,45
+413,Elena Gutiérrez,31,Monterrey,TI,40562.5,12.0,3.7,2018-05-25,Otro,45
+407,Paola López,20,,Recursos Humanos,,,,2015-10-31,,38
+439,Carlos Gómez,38,Monterrey,Recursos Humanos,20363.3,2.0,1.1,2019-02-06,Otro,38
+437,María Gómez,29,querétaro,Finanzas,30432.35,13.0,7.4,2018-02-19,Otro,51
+344,Jorge González,39,Tijuana,Operaciones,27885.18,9.0,4.8,2023-02-01,M,42
+91,Alejandro Gutiérrez,53,Monterrey,Ventas,31114.46,8.0,8.8,2024-11-01,M,33
+428,Ximena González,35,Monterrey,Operaciones,22714.74,4.0,3.8,2018-07-04,Otro,39
+111,Ricardo Gómez,30,Guadalajara,TI,12239.83,0.0,2.0,2022-09-17,Otro,42
+282,Sofía Morales,50,Ciudad de México,VENTAS,25714.57,6.0,1.1,2016-01-17,M,46
+398,Arturo Morales,22,Guadalajara,Ventas,17115.83,0.0,2.4,2024-07-25,M,29
+139,Paola Rodríguez,37,Puebla,Marketing,18148.62,5.0,8.0,2023-08-08,F,42
+400,Emilio Flores,27,tijuana,Recursos Humanos,13554.18,3.0,9.7,2015-09-23,Otro,36
+326,Arturo Chávez,39,Tijuana,TI,14698.67,2.0,9.1,2021-10-14,F,35
+339,Daniela Rivera,39,Ciudad de México,Recursos Humanos,18676.92,0.0,6.2,2017-01-08,F,37
+194,Gabriela Morales,44,ciudad de méxico,FINANZAS,38297.41,12.0,3.5,2019-07-31,F,49
+412,Pedro Rivera,47,querétaro,Recursos Humanos,28960.16,13.0,4.2,2017-10-23,M,37
+138,Sofía Sánchez,30,Guadalajara,Finanzas,31970.62,11.0,2.7,2016-04-13,Otro,42
+335,Alejandro Pérez,39,monterrey,Recursos Humanos,,,,2022-10-31,Otro,40
+164,Fernanda Martínez,46,Tijuana,Operaciones,26386.56,8.0,9.7,2017-01-28,Otro,40
+101,Elena Díaz,36,Tijuana,FINANZAS,14964.21,3.0,3.4,2023-05-23,Otro,43
+257,Andrés Martínez,37,Puebla,Operaciones,35785.3,20.0,4.9,2018-02-19,F,51
+53,Emilio Gutiérrez,55,Ciudad de México,VENTAS,21956.46,10.0,9.6,2021-01-23,Otro,47
+337,Miguel Gutiérrez,46,Puebla,Marketing,,7.0,,2024-02-13,F,61
+89,Ana Rodríguez,44,Puebla,RECURSOS HUMANOS,27940.31,14.0,2.2,2024-09-10,F,46
+427,Miguel Gómez,34,Querétaro,Finanzas,31590.39,8.0,3.8,2024-09-14,M,36
+190,Roberto Ramírez,39,ciudad de méxico,Ventas,26254.51,10.0,7.4,2022-07-24,M,39
+229,Ricardo Chávez,38,Guadalajara,TI,22415.31,0.0,5.1,2022-02-25,F,44
+35,Ximena Torres,47,Guadalajara,Ventas,30288.24,10.0,1.8,2024-11-05,M,53
+486,Paola García,37,Monterrey,Marketing,402807.89,10.0,,2022-10-08,F,35
+46,Javier Pérez,26,Tijuana,Operaciones,15660.09,0.0,1.3,2020-04-20,Otro,36
+36,Paola López,24,Ciudad de México,Marketing,23314.69,4.0,6.7,2024-02-25,F,40
+222,Fernanda Morales,41,Querétaro,Ventas,26629.17,7.0,3.9,2015-10-08,Otro,34
+202,Arturo Torres,31,Puebla,Marketing,28292.4,12.0,1.7,2016-05-12,F,41
+95,Lucía Hernández,28,tijuana,Finanzas,28928.97,10.0,2.6,2020-10-30,M,37
+391,María Sánchez,26,Tijuana,Recursos Humanos,20967.86,6.0,2.4,2019-04-18,F,46
+188,Valeria Ramírez,52,Querétaro,Operaciones,26866.32,9.0,5.9,2019-11-29,F,39
+353,María González,26,Monterrey,Finanzas,33331.53,13.0,2.6,2016-08-26,Otro,43
+133,Fernanda Rodríguez,36,Puebla,Recursos Humanos,16951.58,5.0,5.8,2023-07-15,F,32
+2,Pedro Pérez,40,Tijuana,Ventas,28276.49,13.0,2.7,2023-04-22,Otro,38
+94,Roberto Ortiz,26,Ciudad de México,Finanzas,34039.47,10.0,,2017-02-17,Otro,40
+322,Daniela López,47,Monterrey,Finanzas,33849.11,11.0,2.2,2015-06-04,F,35
+114,Arturo Martínez,31,Puebla,TI,39675.32,11.0,6.4,2022-06-27,F,46
+243,Andrés González,24,Guadalajara,TI,22840.28,0.0,6.5,2024-10-29,Otro,56
+287,Carlos Chávez,31,Querétaro,TI,35827.54,13.0,3.3,2022-05-13,M,52
+242,Héctor Pérez,15,Ciudad de México,,20036.57,4.0,5.3,2023-05-20,F,48
+204,Javier García,41,Querétaro,FINANZAS,30953.29,10.0,1.9,2017-07-09,M,38
+219,Ana Pérez,42,Puebla,Marketing,23598.78,9.0,9.7,2015-11-03,M,37
+285,Fernanda Martínez,37,Puebla,Recursos Humanos,16826.87,3.0,7.6,2023-06-01,Otro,36
+455,Mariana Pérez,23,Querétaro,TI,26033.02,6.0,9.6,2018-08-24,Otro,45
+238,Ximena Torres,48,guadalajara,Operaciones,29885.87,10.0,4.9,2017-06-16,F,45
+63,Paola Ramos,46,Ciudad de México,Operaciones,29051.45,9.0,3.5,2019-09-14,M,45
+27,Valeria Gómez,38,Querétaro,Finanzas,17947.35,5.0,6.8,2017-10-26,Otro,42
+78,Camila Gutiérrez,60,Tijuana,Finanzas,29322.23,10.0,,2015-02-09,Otro,53
+140,Diego González,51,querétaro,OPERACIONES,6686.49,0.0,6.0,2023-01-21,Otro,34
+466,Arturo Gutiérrez,30,Tijuana,Recursos Humanos,14894.92,5.0,1.4,2016-03-23,M,42
+356,Diego Sánchez,48,Puebla,VENTAS,19094.44,1.0,7.0,2017-07-08,F,46
+414,Roberto Gutiérrez,43,Ciudad de México,OPERACIONES,29885.52,11.0,7.9,2016-11-21,Otro,38
+307,Diego López,54,puebla,Marketing,21016.47,9.0,4.2,2019-11-22,M,44
+33,Sofía Rivera,40,Guadalajara,OPERACIONES,27263.1,4.0,6.9,2015-01-03,Otro,44
+24,Andrés Chávez,41,Puebla,Recursos Humanos,26469.19,7.0,7.9,2016-07-20,M,35
+172,Lucía Morales,18,Ciudad de México,Ventas,11917.69,1.0,9.5,2020-07-07,F,46
+263,Sofía Chávez,30,Guadalajara,Ventas,25633.31,7.0,2.6,2017-04-28,Otro,42
+345,Camila Hernández,27,puebla,Recursos Humanos,26251.42,10.0,2.5,2023-01-26,Otro,47
+43,Paola Sánchez,48,Ciudad de México,Ventas,25089.32,13.0,8.3,2022-01-28,Otro,36
+107,Alejandro Ramos,31,Monterrey,VENTAS,18630.42,5.0,2.6,2022-07-18,M,36
+213,Javier Gutiérrez,55,puebla,Finanzas,31202.01,10.0,2.8,2024-10-01,F,42
+478,Javier Ortiz,32,Puebla,TI,39458.66,9.0,2.5,2020-04-01,Otro,44
+426,Lucía Cruz,41,Guadalajara,TI,20745.24,3.0,3.5,2015-07-27,M,42
+143,Mariana Rodríguez,45,Ciudad de México,Operaciones,15301.92,2.0,6.9,2024-04-25,Otro,44
+320,Sergio Flores,48,guadalajara,FINANZAS,25434.68,7.0,8.2,2020-04-04,M,44
+435,Isabel Gómez,44,monterrey,Ventas,21556.45,2.0,2.9,2015-07-29,F,41
+83,Javier Díaz,49,Querétaro,Marketing,14147.46,5.0,9.7,2017-08-27,M,50
+379,Sergio Hernández,40,tijuana,Recursos Humanos,20675.24,10.0,8.4,2016-05-24,F,47
+117,Héctor Morales,41,Puebla,Recursos Humanos,19049.58,5.0,2.5,2024-06-02,M,39
+483,Valeria Martínez,46,Guadalajara,TI,22516.79,4.0,4.0,2018-08-18,F,35
+315,Carlos Ortiz,26,Querétaro,TI,26382.71,7.0,1.8,2018-12-09,F,30
+258,Luis Rivera,47,Guadalajara,Finanzas,36400.74,13.0,6.2,2017-08-25,F,38
+262,Gabriela Ramos,26,ciudad de méxico,Ventas,18979.99,1.0,7.6,2017-09-24,F,53
+149,Andrés González,34,tijuana,OPERACIONES,24631.21,7.0,6.7,2018-01-11,Otro,31
+129,Alejandro Gómez,40,Tijuana,TI,31533.01,2.0,1.2,2016-06-06,F,42
+494,Mariana Rivera,43,Ciudad de México,Operaciones,28949.03,7.0,6.7,2015-09-10,M,48
+146,Javier Díaz,21,tijuana,Recursos Humanos,29234.0,16.0,4.4,2020-09-03,M,37
+165,Elena Rodríguez,37,Tijuana,Finanzas,32543.27,11.0,3.9,2023-02-15,F,42
+278,Carlos Martínez,28,Tijuana,Marketing,24245.33,10.0,10.0,2023-01-31,Otro,41
+217,Ricardo Hernández,36,Guadalajara,Operaciones,32009.29,12.0,9.2,2018-09-21,Otro,32
+367,Andrés González,39,Tijuana,Marketing,19787.07,13.0,3.9,2020-11-14,M,46
+58,Elena Torres,38,Guadalajara,Ventas,39419.9,19.0,2.5,2023-04-02,Otro,47
+332,Roberto Hernández,33,Tijuana,Marketing,43679.45,18.0,5.9,2015-09-27,F,35
+199,Ana Gutiérrez,44,Puebla,Finanzas,37356.08,14.0,8.2,2017-02-07,M,46
+218,Sergio Martínez,43,Puebla,Ventas,21707.21,1.0,2.2,2020-02-15,Otro,46
+77,Isabel Pérez,40,,Recursos Humanos,,,,2023-04-25,M,37
+40,Miguel Gómez,33,Tijuana,Marketing,32382.28,11.0,3.9,2019-11-30,F,39
+329,Jorge Hernández,21,Guadalajara,Marketing,27661.63,13.0,8.7,2019-12-05,F,37
+210,Arturo Ortiz,32,monterrey,Ventas,,13.0,,2023-02-21,F,47
+447,Alejandro Martínez,36,Puebla,OPERACIONES,14296.58,0.0,1.5,2023-12-08,F,51
+405,Roberto López,41,Ciudad de México,Recursos Humanos,23276.51,6.0,3.5,2023-01-15,F,39
+450,Paola Morales,41,Guadalajara,Operaciones,17007.49,6.0,7.1,2023-02-01,Otro,51
+451,Roberto Gómez,29,,Marketing,,,,2015-05-10,,44
+276,Paola Gutiérrez,43,Tijuana,Recursos Humanos,17390.36,8.0,5.6,2021-09-12,F,38
+284,Sofía Gutiérrez,28,Ciudad de México,Operaciones,15559.37,7.0,8.6,2021-04-19,Otro,54
+179,Elena Ramírez,40,Tijuana,Ventas,28434.18,9.0,1.8,2017-09-09,M,54
+403,Elena Pérez,25,Guadalajara,Finanzas,29188.76,10.0,5.3,2019/01/18,M,41
+396,Daniela Gómez,27,querétaro,Ventas,14984.87,6.0,9.1,2023-09-10,F,39
+368,Diego López,52,Querétaro,Operaciones,25743.21,6.0,5.0,2023-10-27,Otro,43
+102,Ximena González,36,Querétaro,Operaciones,,,,2019-07-22,F,38
+324,Sergio López,41,Querétaro,OPERACIONES,18838.87,6.0,7.8,2019-04-24,Otro,36
+365,Daniela Chávez,36,Guadalajara,Marketing,23680.21,7.0,1.6,2018-04-08,M,48
+173,María Chávez,47,Tijuana,Marketing,22002.15,6.0,6.5,2016-09-13,M,46
+442,Fernanda Morales,58,Querétaro,Finanzas,33884.45,9.0,8.0,2021-10-19,M,37
+118,Gabriela Ramírez,43,Querétaro,Finanzas,26357.57,13.0,8.9,2017-09-06,Otro,44
+233,Mariana Ramírez,46,puebla,Recursos Humanos,27601.68,10.0,5.5,2019-04-25,M,44
+122,Elena López,39,Puebla,FINANZAS,27550.77,10.0,8.1,2021-01-31,F,39
+215,Isabel Díaz,33,Ciudad de México,Recursos Humanos,28096.94,15.0,9.9,2020-04-21,Otro,33
+297,Isabel Chávez,34,Querétaro,VENTAS,14420.76,3.0,5.0,2016-09-29,M,30
+247,Alejandro Gómez,28,Querétaro,Recursos Humanos,25470.05,12.0,2.6,2023-11-13,M,40
+325,Camila Chávez,52,Querétaro,Marketing,22114.53,6.0,1.3,2020-01-17,M,37
+253,Carlos Pérez,30,Ciudad de México,Ventas,28220.2,12.0,7.0,2020/07/10,F,49
+308,Ana Cruz,40,Ciudad de México,Recursos Humanos,27200.57,15.0,2.3,2019-10-25,Otro,35
+327,Ricardo Ortiz,38,guadalajara,Ventas,20749.82,10.0,7.6,2016-02-28,F,38
+338,Sofía Ortiz,48,ciudad de méxico,Marketing,32237.89,10.0,9.7,2019-10-01,Otro,38
+462,Carlos Chávez,37,Tijuana,Operaciones,,,,2019-06-05,F,44
+292,Jorge Ramírez,44,Tijuana,RECURSOS HUMANOS,28794.36,13.0,1.9,2018-12-08,F,39
+125,Ricardo García,48,,RECURSOS HUMANOS,,,,2024-07-27,,36
+416,Héctor Ramos,29,monterrey,Operaciones,16838.93,7.0,,2024-04-03,M,32
+11,Arturo Gómez,31,Ciudad de México,OPERACIONES,32324.0,11.0,7.9,2024-04-20,F,47
+318,Jorge Morales,49,Puebla,Operaciones,9986.61,0.0,4.3,2020-01-13,Otro,44
+55,Ricardo Morales,50,Guadalajara,Finanzas,24545.28,4.0,5.3,2016-11-05,M,46
+444,Jorge Gómez,47,Querétaro,Marketing,11153.76,4.0,4.3,2021-08-28,F,43
+480,Camila Ramírez,47,Tijuana,TI,275267.91,12.0,5.6,2023-04-06,M,36
+141,Carlos González,34,Monterrey,Ventas,16569.95,6.0,6.8,2015-04-16,Otro,37
+446,Paola Torres,15,Puebla,Ventas,17016.68,3.0,3.1,2018-09-18,F,40
+30,Miguel Díaz,51,Guadalajara,Finanzas,43552.04,20.0,9.1,2023-02-05,M,40
+131,Alejandro García,56,Ciudad de México,Marketing,38172.75,14.0,9.4,2016-07-09,F,38
+61,Daniela López,36,guadalajara,Ventas,28123.97,10.0,1.6,2015-10-06,Otro,38
+206,Sofía Morales,29,Tijuana,Recursos Humanos,23523.26,8.0,1.7,2022-11-29,Otro,41
+15,Gabriela Rivera,37,Guadalajara,Recursos Humanos,22521.02,15.0,1.2,2017-05-08,F,46
+374,Renata Cruz,29,tijuana,Finanzas,21950.26,4.0,1.1,2017-01-16,Otro,42
+404,Javier Chávez,22,Monterrey,Finanzas,30733.55,9.0,8.8,2016-06-15,Otro,52
+289,Carlos Ramírez,51,Querétaro,TI,41378.02,15.0,2.4,2024-06-23,F,37
+354,Renata Díaz,33,Ciudad de México,TI,31713.22,10.0,6.8,2024-12-02,F,46
+281,Fernanda Díaz,-5,,Marketing,,,,2019-03-14,F,40
+185,Gabriela Pérez,51,Monterrey,TI,34581.53,11.0,4.0,2015-09-02,M,42
+189,María Ramos,37,Ciudad de México,Finanzas,32101.59,9.0,1.9,2018-08-13,Otro,43
+500,Camila Torres,37,Tijuana,Ventas,25389.31,8.0,6.6,2017/11/08,F,37
+193,Gabriela Cruz,32,Monterrey,TI,38457.94,17.0,2.5,2019-11-21,Otro,28
+237,Alejandro Hernández,54,querétaro,Marketing,26023.37,10.0,3.9,2024-05-04,F,47
+286,Andrés Hernández,14,N/A,OPERACIONES,17500.72,5.0,8.1,2018-12-11,F,28
+158,Isabel Sánchez,34,Tijuana,Finanzas,30389.38,9.0,5.5,2022-12-25,Otro,39
+50,Luis Gómez,51,tijuana,RECURSOS HUMANOS,29460.57,12.0,3.9,2017-10-15,M,44
+342,Javier Ortiz,35,Ciudad de México,Marketing,24813.97,10.0,9.0,2024-10-29,F,38
+205,Renata Martínez,37,Puebla,VENTAS,23413.59,2.0,6.0,2024-05-01,Otro,47
+151,Héctor Chávez,39,Monterrey,Recursos Humanos,20233.01,3.0,6.9,2024-04-25,M,31
+298,Jorge Ramos,43,Ciudad de México,Marketing,22664.76,8.0,2.8,2018-01-19,M,40
+265,Ximena Ramos,30,ciudad de méxico,RECURSOS HUMANOS,36165.24,14.0,9.3,2016-06-16,M,45
+415,Paola Chávez,49,Guadalajara,TI,36655.79,11.0,1.8,2022-01-01,Otro,48
+425,Javier Martínez,41,Monterrey,TI,26147.7,5.0,3.6,2016-05-16,F,31
+191,Renata Chávez,39,Querétaro,Ventas,24580.19,4.0,1.4,2024-03-18,Otro,32
+162,Javier Flores,46,Monterrey,Marketing,33345.07,11.0,8.6,2018-01-14,F,48
+75,Lucía Ortiz,41,Puebla,Recursos Humanos,20677.39,3.0,9.7,2016-01-14,M,51
+145,Alejandro Ramos,34,ciudad de méxico,Operaciones,26275.75,13.0,3.6,2018-11-23,M,45
+170,Isabel Morales,47,Ciudad de México,Ventas,19072.72,9.0,7.6,2018-03-10,Otro,31
+100,Fernanda Gómez,46,Tijuana,Recursos Humanos,18714.48,3.0,5.8,2016-06-05,Otro,47
+477,Roberto Martínez,45,Monterrey,RECURSOS HUMANOS,19809.96,6.0,6.3,2022-03-11,F,50
+16,Alejandro Ramírez,23,Tijuana,Marketing,34214.13,13.0,3.2,2015-10-20,Otro,42
+44,Luis Sánchez,41,Ciudad de México,Ventas,25895.73,9.0,5.5,2015-10-18,F,47
+381,Ximena Gómez,16,Monterrey,TI,23905.48,4.0,7.8,2022-10-05,F,36
+376,Miguel Rodríguez,41,Ciudad de México,TI,26133.39,7.0,6.6,2018-07-16,M,40
+465,Héctor Morales,31,Guadalajara,TI,27369.58,11.0,6.9,2018-01-15,Otro,47
+369,Daniela Gutiérrez,54,Ciudad de México,Finanzas,43129.86,14.0,3.1,2015-06-28,F,46
+14,Sergio Sánchez,27,Ciudad de México,Finanzas,30801.85,7.0,6.1,2020/02/01,F,46
+59,Javier Hernández,39,Tijuana,Recursos Humanos,20079.21,4.0,9.5,2015-07-25,M,39
+399,María Cruz,55,Guadalajara,Marketing,40352.2,19.0,5.0,2015-12-26,F,45
+168,Ana Gutiérrez,46,guadalajara,Recursos Humanos,20402.15,9.0,1.2,2015-08-12,M,45
+221,Gabriela López,45,Monterrey,MARKETING,19595.06,0.0,2.5,2019-04-06,Otro,31
+175,Javier Díaz,31,querétaro,OPERACIONES,18450.45,5.0,1.5,2017-07-13,Otro,49
+268,Fernanda García,43,Guadalajara,Recursos Humanos,22717.62,10.0,4.2,2016-06-03,M,36
+76,Gabriela Díaz,23,Monterrey,,17227.2,3.0,9.7,2018-09-28,M,44
+148,Andrés Rivera,20,Tijuana,Finanzas,28037.29,5.0,8.2,2016-09-18,Otro,41
+469,Carlos Díaz,36,Monterrey,Marketing,28889.8,12.0,5.5,2016-02-16,F,51
+156,Ximena Ramírez,58,,Ventas,,,,2017-02-21,,43
+256,Andrés Chávez,50,Tijuana,Marketing,28052.21,16.0,4.5,2024-12-05,M,43
+7,Emilio García,37,Guadalajara,Marketing,20690.18,2.0,3.8,2018-10-25,F,34
+153,Camila Chávez,19,N/A,Marketing,13700.73,1.0,2.5,2018-10-09,F,42
+227,Andrés Chávez,48,Tijuana,TI,31213.83,9.0,3.4,2016-12-18,M,40
+216,Mariana Gómez,22,Puebla,Marketing,36178.43,18.0,8.9,2016-09-15,Otro,52
+99,Carlos Torres,22,Querétaro,Recursos Humanos,38379.87,14.0,1.3,2019-07-31,Otro,40
+249,Diego Ramírez,22,Querétaro,Finanzas,30971.45,10.0,8.3,2019-03-02,Otro,45
+277,Daniela Torres,28,puebla,Operaciones,18561.22,7.0,6.6,2019-10-29,Otro,45
+106,Emilio González,38,Tijuana,Ventas,23154.31,8.0,2.4,2020-10-12,F,40
+184,Arturo Rodríguez,42,Puebla,VENTAS,30209.67,11.0,7.1,2017-07-09,Otro,47
+245,Arturo Morales,30,monterrey,Marketing,15428.17,6.0,3.6,2024-01-08,F,41
+250,Carlos Sánchez,32,Puebla,Ventas,26487.85,8.0,6.4,2024-11-30,Otro,42
+119,Lucía Cruz,50,ciudad de méxico,Marketing,12847.5,5.0,5.2,2017-08-18,F,35
+207,Lucía Díaz,27,Puebla,Finanzas,32720.75,6.0,8.2,2020-02-14,M,45
+113,Mariana Ortiz,31,Puebla,Ventas,21158.35,8.0,1.6,2017-10-17,Otro,39
+17,Roberto González,52,Querétaro,Marketing,17766.03,5.0,9.4,2016-10-31,M,38
+445,Fernanda Ortiz,39,Querétaro,Operaciones,25293.37,8.0,8.0,2022-12-12,F,43
+305,Ricardo Díaz,50,Guadalajara,TI,394551.45,11.0,1.1,2020-12-21,F,34
+473,María Chávez,20,Guadalajara,Operaciones,23783.28,9.0,2.2,2023-02-09,Otro,41
+20,Fernanda Gómez,50,monterrey,Ventas,11579.3,6.0,3.0,2021-05-12,M,44
+231,Camila Torres,49,Tijuana,Operaciones,19851.1,2.0,9.7,2015-10-30,M,35
+490,Pedro Sánchez,31,Guadalajara,Finanzas,36876.31,11.0,8.5,2020-02-07,M,53
+383,Andrés López,37,Puebla,Operaciones,27432.86,8.0,6.5,2021-02-12,M,43
+8,Lucía Pérez,65,guadalajara,Recursos Humanos,31474.55,13.0,9.3,2016-01-15,M,47
+330,Daniela Ortiz,48,Querétaro,TI,49067.84,21.0,7.4,2019-03-08,F,42
+161,Ricardo Gutiérrez,37,Querétaro,Recursos Humanos,28910.8,11.0,8.9,2023-05-14,F,33
+352,Arturo Martínez,36,Tijuana,Operaciones,31951.8,14.0,2.1,2018-03-13,M,42
+135,María Morales,35,ciudad de méxico,Marketing,14017.03,0.0,5.5,2015-08-02,Otro,40
+471,Gabriela Morales,11,Puebla,Marketing,26346.95,8.0,4.0,2023-06-24,M,44
+47,Pedro Morales,61,puebla,TI,21495.04,0.0,1.3,2016-02-02,M,32
+123,Camila Díaz,44,Ciudad de México,TI,47977.47,19.0,2.4,2019-05-15,F,43
+424,Sergio Rivera,46,Puebla,TI,34696.33,10.0,5.7,2020-10-10,F,50
+311,Roberto Cruz,22,Tijuana,Recursos Humanos,411988.96,14.0,6.8,2019-11-24,M,57
+39,Elena Gutiérrez,35,Tijuana,Marketing,30092.95,11.0,9.7,2022-12-30,M,41
+463,Renata Rivera,45,guadalajara,Recursos Humanos,20802.51,7.0,4.5,2018-03-24,M,49
+294,María Pérez,25,Tijuana,Marketing,22124.72,5.0,8.0,2016-01-11,M,36
+92,Lucía González,37,Querétaro,Recursos Humanos,27074.46,11.0,9.8,2016-03-20,M,32
+482,Roberto Gómez,46,Puebla,Operaciones,27749.86,7.0,8.8,2015-12-22,F,47
+218,Sergio Martínez,43,Puebla,Ventas,21707.21,1.0,2.2,2020-02-15,Otro,46
+377,Arturo Torres,34,Querétaro,FINANZAS,27074.03,4.0,5.4,2020-04-23,Otro,42
+124,Ximena Chávez,27,N/A,Ventas,24639.09,3.0,8.9,2019-04-08,Otro,44
+37,María Gutiérrez,38,Guadalajara,TI,40191.37,15.0,2.8,2020-04-30,Otro,58
+200,Daniela Rivera,27,Querétaro,Finanzas,28409.91,7.0,4.9,2019-12-16,Otro,37
+423,Roberto Pérez,56,Monterrey,Marketing,32638.64,14.0,3.2,2023-03-27,F,39
+3,Ximena Gutiérrez,40,Ciudad de México,Operaciones,,0.0,,2015-05-11,F,38
+430,Ximena Torres,37,Puebla,Ventas,41675.11,17.0,7.3,2019-05-30,M,34
+392,Paola Hernández,38,Querétaro,TI,23599.33,7.0,1.6,2020-01-17,Otro,49
+321,Camila Torres,26,Monterrey,Operaciones,14889.94,0.0,4.9,2018-12-12,M,52
+395,Pedro Martínez,43,,MARKETING,,,,2020-08-06,,41
+48,Alejandro Díaz,29,Monterrey,Finanzas,204533.21,6.0,2.9,2020-03-27,F,42
+224,Carlos Martínez,17,Puebla,TI,31213.0,9.0,3.2,2018-05-11,Otro,49
+29,Ximena Gutiérrez,30,monterrey,Marketing,25454.07,6.0,8.4,2016-04-01,F,34
+201,Isabel Hernández,37,guadalajara,Recursos Humanos,15512.42,0.0,3.4,2016/06/20,Otro,37
+22,Ximena Cruz,28,Guadalajara,Recursos Humanos,32925.8,15.0,3.7,2017-10-07,M,31
+174,Sofía Chávez,49,Monterrey,VENTAS,,16.0,,2016-04-30,M,42
+21,Ximena Flores,34,Guadalajara,Marketing,17954.86,3.0,5.7,2019-06-09,F,44
+32,Sergio Torres,44,Tijuana,Operaciones,383002.23,14.0,1.1,2017-03-25,Otro,47
+87,Sergio Hernández,41,Puebla,TI,30954.61,4.0,5.7,2024-02-27,M,42
+64,Alejandro Chávez,43,Querétaro,Operaciones,,4.0,,2017-12-04,F,34
+348,Emilio Morales,56,Guadalajara,Recursos Humanos,24585.35,9.0,8.4,2021-05-25,Otro,30
+272,Emilio Ortiz,43,monterrey,Finanzas,29021.51,10.0,4.6,2015-05-08,Otro,40
+364,Carlos Morales,48,Querétaro,Operaciones,20313.25,3.0,6.3,2022-02-01,M,47
+82,Elena Sánchez,45,Tijuana,Ventas,35800.97,15.0,8.8,2023-10-01,F,41
+382,Ricardo Rivera,43,querétaro,Recursos Humanos,28305.62,7.0,4.3,2023-02-26,M,48
+230,Lucía Cruz,16,Monterrey,Marketing,37915.46,22.0,1.3,2024-01-09,M,44
+10,Emilio Hernández,24,,Finanzas,,,,2016-05-26,,42
+359,Ricardo Pérez,32,Tijuana,Finanzas,28237.92,7.0,3.5,2021-11-25,F,43
+323,Luis Rivera,45,Monterrey,Ventas,31399.38,14.0,3.4,2024-09-09,Otro,40
+411,Sofía Torres,44,Guadalajara,TI,30675.16,8.0,7.2,2022-12-15,F,39
+250,Carlos Sánchez,32,Puebla,Ventas,26487.85,8.0,6.4,2024-11-30,Otro,42
+171,Ricardo Morales,33,Puebla,Recursos Humanos,16822.2,6.0,3.7,2015-07-30,M,36
+485,Camila Ramírez,27,Monterrey,Recursos Humanos,24982.15,6.0,4.5,2023-02-08,Otro,47
+328,Emilio Flores,26,Tijuana,Ventas,21667.37,10.0,9.7,2022-03-31,Otro,56
+310,Carlos Gómez,21,Ciudad de México,RECURSOS HUMANOS,39724.37,15.0,1.0,2023-12-27,M,37
+438,Renata Ramos,39,Tijuana,Operaciones,19886.07,7.0,1.5,2016-06-11,M,33
+453,Andrés Pérez,21,Puebla,Marketing,32694.42,8.0,1.7,2019-08-08,M,42
+52,Jorge Ramírez,30,Puebla,TI,41413.01,16.0,3.3,2019-12-21,M,40
+266,Javier Ramírez,32,Guadalajara,Ventas,15291.99,0.0,8.6,2024-09-18,Otro,46
+441,Daniela Hernández,200,Ciudad de México,Ventas,,11.0,,2023-01-01,M,40
+487,Pedro Hernández,43,Tijuana,Ventas,24628.25,8.0,7.5,2018-06-10,F,38
+103,Javier García,54,Monterrey,Recursos Humanos,29368.11,12.0,1.8,2019-10-27,M,50
+271,Camila Ortiz,38,Guadalajara,Operaciones,27076.31,7.0,8.8,2023-02-26,M,40
+19,Pedro Flores,38,ciudad de méxico,TI,33941.79,12.0,3.1,2024-01-11,M,40
+316,Héctor Pérez,42,Guadalajara,Ventas,16959.39,1.0,4.8,2017-11-14,M,45
+355,Diego García,39,Puebla,Ventas,31398.67,17.0,1.3,2020-08-18,F,37
+350,Andrés González,43,Guadalajara,Operaciones,16338.86,3.0,4.1,2024-10-15,M,39
+144,Gabriela Sánchez,34,Ciudad de México,Marketing,25455.46,6.0,8.7,2024-07-14,F,36
+62,Alejandro Sánchez,46,Puebla,VENTAS,18511.05,5.0,7.3,2017-10-05,Otro,39
+394,Daniela Rivera,56,Puebla,Recursos Humanos,20816.12,5.0,1.2,2018-02-15,Otro,35
+270,Ricardo Cruz,46,Monterrey,Operaciones,25605.22,8.0,8.7,2016-03-22,Otro,41
+109,Pedro Morales,32,querétaro,Ventas,30203.67,11.0,9.4,2019-08-25,F,36
+156,Ximena Ramírez,58,,Ventas,,,,2017-02-21,,43
+459,Lucía Gutiérrez,28,Monterrey,TI,39686.46,10.0,5.5,2023-08-25,F,44
+116,Renata Ortiz,39,Puebla,Operaciones,26552.18,8.0,8.6,2016-10-13,F,51
+434,Carlos Díaz,23,Guadalajara,Recursos Humanos,19940.49,0.0,8.7,2019-02-07,Otro,40
+317,Elena González,50,,TI,,,,2015-11-05,Otro,36
+86,Pedro Ramírez,24,Guadalajara,Marketing,31241.79,10.0,4.2,2019-04-16,M,51
+366,Andrés García,41,Querétaro,Recursos Humanos,31660.62,13.0,8.5,2021-05-26,M,45
+49,Sergio Hernández,30,Tijuana,Marketing,25982.29,9.0,5.9,2016-02-08,Otro,38
+192,Lucía Chávez,41,Ciudad de México,TI,25725.85,5.0,7.9,2020-10-26,F,29
+361,Sofía Gutiérrez,28,tijuana,Operaciones,28456.15,13.0,8.9,2019-09-30,Otro,46
+340,Elena Flores,49,Puebla,TI,36811.56,10.0,5.8,2016-07-17,M,40
+137,Isabel García,35,guadalajara,TI,32043.44,2.0,1.6,2021-12-19,M,42
+475,Renata Gómez,44,Puebla,TI,24415.25,2.0,4.8,2024-10-12,Otro,44
+134,Ximena Gómez,35,Monterrey,Finanzas,37510.5,11.0,5.1,2024-05-12,F,37
+362,Carlos Torres,41,,Recursos Humanos,,,,2015-07-15,,42
+498,Ximena Ortiz,26,Puebla,VENTAS,,,,2016-06-24,F,38
+341,Sofía López,42,Monterrey,VENTAS,280220.61,3.0,8.7,2023-08-24,Otro,48
+452,Paola Martínez,41,Guadalajara,Ventas,23843.68,11.0,9.6,2018-07-08,F,41
